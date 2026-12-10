@@ -3,7 +3,7 @@
  "package": "pycdlib",
  "version": "1.0.0",
  "title": "مكتبة pycdlib للغة APL",
- "description": "مكتبة pycdlib للغة APL. كلمات عربية للغة APL تلف حزمة pycdlib.",
+ "description": "تعديل ملفات ISO وإنشاؤها بأسماء عربية: الأدلة والإقلاع والأنساق.",
  "entry": "pycdlib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
